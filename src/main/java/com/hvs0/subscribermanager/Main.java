@@ -1,3 +1,5 @@
+package com.hvs0.subscribermanager;
+
 import java.awt.BorderLayout;
 import java.awt.FlowLayout;
 import java.io.IOException;
