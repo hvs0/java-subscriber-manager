@@ -1,9 +1,9 @@
 # Java Subscriber Manager
 
-A console program for a small internet service provider. It records
+A Swing desktop program for a small internet service provider. It records
 subscribers, their plans and monthly fees, and totals the monthly revenue.
 
-- Data is saved to `subscribers.csv` in the directory you run the program from.
+- Data is saved to `subscribers.csv` in the directory you start the program from.
 - Standard library only.
 
 ## Requirements
@@ -21,7 +21,7 @@ java -cp out Main
 ## Files
 
 - `src/SubscriberStore.java`: the subscriber model and CSV storage.
-- `src/Main.java`: the console menu.
+- `src/Main.java`: the Swing window.
 
 ## License
 
